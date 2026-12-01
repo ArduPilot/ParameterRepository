@@ -244,7 +244,7 @@ This is the serial port number where SERIALx_PROTOCOL will be set to GPS.
 
 - RebootRequired: True
 
-## MB_CAN_PORT: Moving Baseline CAN Port option
+## GPS_MB_ONLY_PORT: Moving Baseline CAN Port option
 
 *Note: This parameter is for advanced users*
 
@@ -687,7 +687,7 @@ This is the rate at which extended ESC Telemetry will be sent across the CAN bus
 
 - Increment: 1
 
-## IMU_SAMPLE_RATE: IMU Sample Rate
+## INS_SAMPLE_RATE: IMU Sample Rate
 
 IMU Sample Rate
 

@@ -674,6 +674,16 @@
       "DisplayName": "Eeprom format version number",
       "User": "Advanced"
     },
+    "GPS_MB_ONLY_PORT": {
+      "Description": "Autoselect dedicated CAN port on which moving baseline data will be transmitted.",
+      "DisplayName": "Moving Baseline CAN Port option",
+      "RebootRequired": "True",
+      "User": "Advanced",
+      "Values": {
+        "0": "Sends moving baseline data on all ports",
+        "1": "auto select remaining port for transmitting Moving baseline Data"
+      }
+    },
     "GPS_PORT": {
       "Description": "This is the serial port number where SERIALx_PROTOCOL will be set to GPS.",
       "DisplayName": "GPS Serial Port",
@@ -701,7 +711,7 @@
       "Units": "Hz",
       "User": "Advanced"
     },
-    "IMU_SAMPLE_RATE": {
+    "INS_SAMPLE_RATE": {
       "Description": "IMU Sample Rate",
       "DisplayName": "IMU Sample Rate",
       "Range": {
@@ -728,16 +738,6 @@
       "Description": "4 byte bitmap of log types to enable",
       "DisplayName": "Log bitmask",
       "User": "Standard"
-    },
-    "MB_CAN_PORT": {
-      "Description": "Autoselect dedicated CAN port on which moving baseline data will be transmitted.",
-      "DisplayName": "Moving Baseline CAN Port option",
-      "RebootRequired": "True",
-      "User": "Advanced",
-      "Values": {
-        "0": "Sends moving baseline data on all ports",
-        "1": "auto select remaining port for transmitting Moving baseline Data"
-      }
     },
     "MSP_PORT": {
       "Description": "This is the serial port number where SERIALx_PROTOCOL will be set to MSP",

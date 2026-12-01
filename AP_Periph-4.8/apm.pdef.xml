@@ -135,7 +135,7 @@
         <field name="Increment">1</field>
         <field name="RebootRequired">True</field>
       </param>
-      <param humanName="Moving Baseline CAN Port option" name="AP_Periph:MB_CAN_PORT" documentation="Autoselect dedicated CAN port on which moving baseline data will be transmitted." user="Advanced">
+      <param humanName="Moving Baseline CAN Port option" name="AP_Periph:GPS_MB_ONLY_PORT" documentation="Autoselect dedicated CAN port on which moving baseline data will be transmitted." user="Advanced">
         <values>
           <value code="0">Sends moving baseline data on all ports</value>
           <value code="1">auto select remaining port for transmitting Moving baseline Data</value>
@@ -420,7 +420,7 @@
         <field name="Range">0 50</field>
         <field name="Increment">1</field>
       </param>
-      <param humanName="IMU Sample Rate" name="AP_Periph:IMU_SAMPLE_RATE" documentation="IMU Sample Rate" user="Standard">
+      <param humanName="IMU Sample Rate" name="AP_Periph:INS_SAMPLE_RATE" documentation="IMU Sample Rate" user="Standard">
         <field name="Range">0 1000</field>
       </param>
       <param humanName="Servo Command Timeout" name="AP_Periph:SRV_CMD_TIME_OUT" documentation="This is the duration (ms) with which to hold the last driven servo command before timing out and zeroing the servo outputs. To disable zeroing of outputs in event of CAN loss, use 0. Use values greater than the expected duration between two CAN frames to ensure Periph is not starved of ESC Raw Commands." user="Advanced">

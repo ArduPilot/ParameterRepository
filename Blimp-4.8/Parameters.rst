@@ -36099,7 +36099,7 @@ EK3\_SRC\_OPTIONS: EKF Source Options
 
 | *Note: This parameter is for advanced users*
 
-EKF Source Options\. Bit 0\: Fuse all velocity sources present in EK3\_SRCx\_VEL\_\. Bit 1\: Align external navigation position when using optical flow\. Bit 3\: Use SRC per core\. By default\, EKF source selection is controlled via the EK3\_SRC parameters\, allowing only one source to be active at a time across all cores \(switchable via MAVLink\, Lua\, or RC\)\. Enabling this bit maps EKF core 1 to SRC1\, core 2 to SRC2\, etc\.\, allowing each core to run independently with a dedicated source\.
+EKF Source Options\. Bit 0\: Fuse all velocity sources present in EK3\_SRCx\_VEL\_\. Bit 1\: Align external navigation position when using optical flow\. Bit 3\: Use SRC per core\. By default\, EKF source selection is controlled via the EK3\_SRC parameters\, allowing only one source to be active at a time across all cores \(switchable via MAVLink\, Lua\, or RC\)\. Enabling this bit maps EKF core 1 to SRC1\, core 2 to SRC2\, etc\.\, allowing each core to run independently with a dedicated source\. A source set selection is then refused\, as each core keeps its own set\; EK3\_PRIMARY sets the preferred core\.
 
 
 +------------------------------------------+
@@ -36281,23 +36281,21 @@ FENCE\_OPTIONS: Fence options
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-When bit 0 is set disable mode change following fence action until fence breach is cleared\. When bit 1 is set the allowable flight areas is the union of all polygon and circle fence areas instead of the intersection\, which means a fence breach occurs only if you are outside all of the fence areas\.
+When bit 0 is set disable mode change following fence action until fence breach is cleared \(Plane only\)\. When bit 1 is set the allowable flight areas is the union of all polygon and circle fence areas instead of the intersection\, which means a fence breach occurs only if you are outside all of the fence areas\.
 
 
-+------------------------------------------------------------------------------------+
-| Bitmask                                                                            |
-+====================================================================================+
-| +-----+--------------------------------------------------------------------------+ |
-| | Bit | Meaning                                                                  | |
-| +=====+==========================================================================+ |
-| | 0   | Disable mode change following fence action until fence breach is cleared | |
-| +-----+--------------------------------------------------------------------------+ |
-| | 1   | Allow union of inclusion areas                                           | |
-| +-----+--------------------------------------------------------------------------+ |
-| | 2   | Notify on margin breaches                                                | |
-| +-----+--------------------------------------------------------------------------+ |
-|                                                                                    |
-+------------------------------------------------------------------------------------+
++------------------------------------------+
+| Bitmask                                  |
++==========================================+
+| +-----+--------------------------------+ |
+| | Bit | Meaning                        | |
+| +=====+================================+ |
+| | 1   | Allow union of inclusion areas | |
+| +-----+--------------------------------+ |
+| | 2   | Notify on margin breaches      | |
+| +-----+--------------------------------+ |
+|                                          |
++------------------------------------------+
 
 
 
