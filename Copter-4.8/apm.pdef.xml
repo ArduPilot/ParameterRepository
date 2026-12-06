@@ -57,7 +57,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Land</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -91,7 +91,7 @@
           <value code="3">Enabled always Land</value>
           <value code="4">Enabled always SmartRTL or RTL</value>
           <value code="5">Enabled always SmartRTL or Land</value>
-          <value code="6">Enabled Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Enabled Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Enabled always Brake or Land</value>
         </values>
       </param>
@@ -669,7 +669,7 @@
           <value code="2">RTL</value>
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
         </values>
       </param>
       <param humanName="DeadReckon Failsafe Timeout" name="ArduCopter:FS_DR_TIMEOUT" documentation="DeadReckoning is available for this many seconds after losing position and/or velocity source.  After this timeout elapses the EKF failsafe will trigger in modes requiring a position estimate" user="Standard">
@@ -4878,7 +4878,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -4890,7 +4890,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -5229,7 +5229,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -5241,7 +5241,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -5580,7 +5580,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -5592,7 +5592,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -5931,7 +5931,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -5943,7 +5943,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -6282,7 +6282,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -6294,7 +6294,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -6633,7 +6633,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -6645,7 +6645,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -6984,7 +6984,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -6996,7 +6996,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -7335,7 +7335,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -7347,7 +7347,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -7686,7 +7686,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -7698,7 +7698,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -8037,7 +8037,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -8049,7 +8049,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -8388,7 +8388,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -8400,7 +8400,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -8739,7 +8739,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -8751,7 +8751,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -9090,7 +9090,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -9102,7 +9102,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -9441,7 +9441,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -9453,7 +9453,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -9792,7 +9792,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -9804,7 +9804,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -10143,7 +10143,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -10155,7 +10155,7 @@
           <value code="3">SmartRTL or RTL</value>
           <value code="4">SmartRTL or Land</value>
           <value code="5">Terminate</value>
-          <value code="6">Auto DO_LAND_START/DO_RETURN_PATH_START or RTL</value>
+          <value code="6">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL</value>
           <value code="7">Brake or Land</value>
         </values>
       </param>
@@ -15505,6 +15505,7 @@
           <value code="3">SmartRTL or RTL or Land</value>
           <value code="4">Brake or Land</value>
           <value code="5">SmartRTL or Land</value>
+          <value code="9">Auto DO_RETURN_PATH_START/DO_LAND_START or RTL or Land</value>
         </values>
       </param>
       <param humanName="Fence Maximum Altitude" name="FENCE_ALT_MAX" documentation="Maximum altitude allowed before geofence triggers. See FENCE_ALT_MAX_TP for reference frame." user="Standard">

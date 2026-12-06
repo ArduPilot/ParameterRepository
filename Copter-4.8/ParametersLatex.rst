@@ -191,7 +191,7 @@ Controls whether failsafe will be invoked \(and what action to take\) when conne
 +-------+----------------------------------------------------------------------------+
 | 5     | Land                                                                       |
 +-------+----------------------------------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL                             |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL                             |
 +-------+----------------------------------------------------------------------------+
 | 7     | Brake or Land                                                              |
 +-------+----------------------------------------------------------------------------+
@@ -294,7 +294,7 @@ The throttle failsafe allows you to configure a software failsafe activated by a
 +-------+--------------------------------------------------------------+
 | 5     | Enabled always SmartRTL or Land                              |
 +-------+--------------------------------------------------------------+
-| 6     | Enabled Auto DO_LAND_START/DO_RETURN_PATH_START or RTL       |
+| 6     | Enabled Auto DO_RETURN_PATH_START/DO_LAND_START or RTL       |
 +-------+--------------------------------------------------------------+
 | 7     | Enabled always Brake or Land                                 |
 +-------+--------------------------------------------------------------+
@@ -1863,7 +1863,7 @@ Failsafe action taken immediately as deadreckoning starts\. Deadreckoning starts
 +-------+------------------------------------------------+
 | 4     | SmartRTL or Land                               |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 
 
@@ -17200,7 +17200,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -17232,7 +17232,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -18416,7 +18416,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -18448,7 +18448,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -19632,7 +19632,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -19664,7 +19664,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -20848,7 +20848,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -20880,7 +20880,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -22064,7 +22064,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -22096,7 +22096,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -23280,7 +23280,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -23312,7 +23312,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -24496,7 +24496,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -24528,7 +24528,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -25712,7 +25712,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -25744,7 +25744,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -26928,7 +26928,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -26960,7 +26960,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -28144,7 +28144,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -28176,7 +28176,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -29360,7 +29360,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -29392,7 +29392,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -30576,7 +30576,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -30608,7 +30608,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -31792,7 +31792,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -31824,7 +31824,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -33008,7 +33008,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -33040,7 +33040,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -34224,7 +34224,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -34256,7 +34256,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -35440,7 +35440,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -35472,7 +35472,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 +-------+------------------------------------------------+
 | 5     | Terminate                                      |
 +-------+------------------------------------------------+
-| 6     | Auto DO_LAND_START/DO_RETURN_PATH_START or RTL |
+| 6     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL |
 +-------+------------------------------------------------+
 | 7     | Brake or Land                                  |
 +-------+------------------------------------------------+
@@ -51619,21 +51619,23 @@ FENCE\_ACTION: Fence Action
 What action should be taken when fence is breached
 
 
-+-------+-------------------------+
-| Value | Meaning                 |
-+=======+=========================+
-| 0     | Report Only             |
-+-------+-------------------------+
-| 1     | RTL or Land             |
-+-------+-------------------------+
-| 2     | Always Land             |
-+-------+-------------------------+
-| 3     | SmartRTL or RTL or Land |
-+-------+-------------------------+
-| 4     | Brake or Land           |
-+-------+-------------------------+
-| 5     | SmartRTL or Land        |
-+-------+-------------------------+
++-------+--------------------------------------------------------+
+| Value | Meaning                                                |
++=======+========================================================+
+| 0     | Report Only                                            |
++-------+--------------------------------------------------------+
+| 1     | RTL or Land                                            |
++-------+--------------------------------------------------------+
+| 2     | Always Land                                            |
++-------+--------------------------------------------------------+
+| 3     | SmartRTL or RTL or Land                                |
++-------+--------------------------------------------------------+
+| 4     | Brake or Land                                          |
++-------+--------------------------------------------------------+
+| 5     | SmartRTL or Land                                       |
++-------+--------------------------------------------------------+
+| 9     | Auto DO_RETURN_PATH_START/DO_LAND_START or RTL or Land |
++-------+--------------------------------------------------------+
 
 
 

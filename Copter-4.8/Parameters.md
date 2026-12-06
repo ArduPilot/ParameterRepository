@@ -80,7 +80,7 @@ Controls whether failsafe will be invoked (and what action to take) when connect
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Land|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## GPS_HDOP_GOOD: GPS Hdop Good
@@ -120,7 +120,7 @@ The throttle failsafe allows you to configure a software failsafe activated by a
 |3|Enabled always Land|
 |4|Enabled always SmartRTL or RTL|
 |5|Enabled always SmartRTL or Land|
-|6|Enabled Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Enabled Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Enabled always Brake or Land|
 
 ## FS_THR_VALUE: Throttle Failsafe Value
@@ -841,7 +841,7 @@ Failsafe action taken immediately as deadreckoning starts. Deadreckoning starts 
 |2|RTL|
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 
 ## FS_DR_TIMEOUT: DeadReckon Failsafe Timeout
 
@@ -7658,7 +7658,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATT2_FS_CRT_ACT: Critical battery failsafe action
@@ -7673,7 +7673,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATT2_ARM_VOLT: Required arming voltage
@@ -8181,7 +8181,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATT3_FS_CRT_ACT: Critical battery failsafe action
@@ -8196,7 +8196,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATT3_ARM_VOLT: Required arming voltage
@@ -8704,7 +8704,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATT4_FS_CRT_ACT: Critical battery failsafe action
@@ -8719,7 +8719,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATT4_ARM_VOLT: Required arming voltage
@@ -9227,7 +9227,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATT5_FS_CRT_ACT: Critical battery failsafe action
@@ -9242,7 +9242,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATT5_ARM_VOLT: Required arming voltage
@@ -9750,7 +9750,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATT6_FS_CRT_ACT: Critical battery failsafe action
@@ -9765,7 +9765,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATT6_ARM_VOLT: Required arming voltage
@@ -10273,7 +10273,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATT7_FS_CRT_ACT: Critical battery failsafe action
@@ -10288,7 +10288,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATT7_ARM_VOLT: Required arming voltage
@@ -10796,7 +10796,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATT8_FS_CRT_ACT: Critical battery failsafe action
@@ -10811,7 +10811,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATT8_ARM_VOLT: Required arming voltage
@@ -11319,7 +11319,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATT9_FS_CRT_ACT: Critical battery failsafe action
@@ -11334,7 +11334,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATT9_ARM_VOLT: Required arming voltage
@@ -11842,7 +11842,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATTA_FS_CRT_ACT: Critical battery failsafe action
@@ -11857,7 +11857,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATTA_ARM_VOLT: Required arming voltage
@@ -12365,7 +12365,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATTB_FS_CRT_ACT: Critical battery failsafe action
@@ -12380,7 +12380,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATTB_ARM_VOLT: Required arming voltage
@@ -12888,7 +12888,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATTC_FS_CRT_ACT: Critical battery failsafe action
@@ -12903,7 +12903,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATTC_ARM_VOLT: Required arming voltage
@@ -13411,7 +13411,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATTD_FS_CRT_ACT: Critical battery failsafe action
@@ -13426,7 +13426,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATTD_ARM_VOLT: Required arming voltage
@@ -13934,7 +13934,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATTE_FS_CRT_ACT: Critical battery failsafe action
@@ -13949,7 +13949,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATTE_ARM_VOLT: Required arming voltage
@@ -14457,7 +14457,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATTF_FS_CRT_ACT: Critical battery failsafe action
@@ -14472,7 +14472,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATTF_ARM_VOLT: Required arming voltage
@@ -14980,7 +14980,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATTG_FS_CRT_ACT: Critical battery failsafe action
@@ -14995,7 +14995,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATTG_ARM_VOLT: Required arming voltage
@@ -15503,7 +15503,7 @@ What action the vehicle should perform if it hits a low battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATT_FS_CRT_ACT: Critical battery failsafe action
@@ -15518,7 +15518,7 @@ What action the vehicle should perform if it hits a critical battery failsafe
 |3|SmartRTL or RTL|
 |4|SmartRTL or Land|
 |5|Terminate|
-|6|Auto DO_LAND_START/DO_RETURN_PATH_START or RTL|
+|6|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL|
 |7|Brake or Land|
 
 ## BATT_ARM_VOLT: Required arming voltage
@@ -22930,6 +22930,7 @@ What action should be taken when fence is breached
 |3|SmartRTL or RTL or Land|
 |4|Brake or Land|
 |5|SmartRTL or Land|
+|9|Auto DO_RETURN_PATH_START/DO_LAND_START or RTL or Land|
 
 ## FENCE_ALT_MAX: Fence Maximum Altitude
 

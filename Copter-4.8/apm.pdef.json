@@ -3331,7 +3331,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -3346,7 +3346,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -3770,7 +3770,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -3785,7 +3785,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -4209,7 +4209,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -4224,7 +4224,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -4648,7 +4648,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -4663,7 +4663,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -5087,7 +5087,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -5102,7 +5102,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -5526,7 +5526,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -5541,7 +5541,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -5965,7 +5965,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -5980,7 +5980,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -6404,7 +6404,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -6419,7 +6419,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -6843,7 +6843,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -6858,7 +6858,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -7282,7 +7282,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -7297,7 +7297,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -7721,7 +7721,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -7736,7 +7736,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -8160,7 +8160,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -8175,7 +8175,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -8599,7 +8599,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -8614,7 +8614,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -9038,7 +9038,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -9053,7 +9053,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -9477,7 +9477,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -9492,7 +9492,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -9916,7 +9916,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -9931,7 +9931,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Terminate",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -16133,7 +16133,7 @@
         "2": "RTL",
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL"
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL"
       }
     },
     "FS_DR_TIMEOUT": {
@@ -16192,7 +16192,7 @@
         "3": "SmartRTL or RTL",
         "4": "SmartRTL or Land",
         "5": "Land",
-        "6": "Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Brake or Land"
       }
     },
@@ -16231,7 +16231,7 @@
         "3": "Enabled always Land",
         "4": "Enabled always SmartRTL or RTL",
         "5": "Enabled always SmartRTL or Land",
-        "6": "Enabled Auto DO_LAND_START/DO_RETURN_PATH_START or RTL",
+        "6": "Enabled Auto DO_RETURN_PATH_START/DO_LAND_START or RTL",
         "7": "Enabled always Brake or Land"
       }
     },
@@ -18761,7 +18761,8 @@
         "2": "Always Land",
         "3": "SmartRTL or RTL or Land",
         "4": "Brake or Land",
-        "5": "SmartRTL or Land"
+        "5": "SmartRTL or Land",
+        "9": "Auto DO_RETURN_PATH_START/DO_LAND_START or RTL or Land"
       }
     },
     "FENCE_ALT_MAX": {
