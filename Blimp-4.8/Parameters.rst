@@ -80117,7 +80117,7 @@ SERVO\_BLH\_POLES: BLHeli Motor Poles
 | *Note: This parameter is for advanced users*
 | *Note: Reboot required after change*
 
-This allows calculation of true RPM from ESC\'s eRPM\. The default is 14\.
+Generally the number of magnets \(magnet poles\) in your motor\(s\)\, not stator poles\. This allows calculation of true RPM from ESC\'s eRPM\. The default is 14\.
 
 
 +----------+

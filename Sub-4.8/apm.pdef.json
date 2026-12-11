@@ -29333,7 +29333,7 @@
       "Units": "m"
     },
     "FOLLP_DIST_CLOSE": {
-      "Description": "When closer than this distance assume we track by heading",
+      "Description": "When closer than this distance assume we track by heading. A target more than 4 times this distance away is steered at by position, ignoring its heading and roll",
       "DisplayName": "Plane Follow Scripting Close Distance",
       "Range": {
         "high": "100",
@@ -29374,6 +29374,14 @@
       "Description": "Mode to switch to if the target is lost (no signal or > FOLL_DIST_MAX).",
       "DisplayName": "Plane Follow lost target mode",
       "User": "Standard"
+    },
+    "FOLLP_HDG_FF": {
+      "Description": "scales how far ahead of the target's heading the commanded heading is placed while the target is banked. 1 is the heading error GUIDED_P needs to hold the target's bank, 0 disables",
+      "DisplayName": "Plane Follow turn heading feed-forward",
+      "Range": {
+        "high": "2",
+        "low": "0"
+      }
     },
     "FOLLP_LkAHD": {
       "Description": "Time to \"lookahead\" when calculating distance errors",
@@ -29460,7 +29468,7 @@
       "Description": "D term for the crosstrack/heading PID controller",
       "DisplayName": "Plane Follow crosstrack PID controller D term",
       "Range": {
-        "high": "1",
+        "high": "2",
         "low": "0"
       }
     },
@@ -60204,7 +60212,7 @@
       }
     },
     "SERVO_BLH_POLES": {
-      "Description": "This allows calculation of true RPM from ESC's eRPM. The default is 14.",
+      "Description": "Generally the number of magnets (magnet poles) in your motor(s), not stator poles. This allows calculation of true RPM from ESC's eRPM. The default is 14.",
       "DisplayName": "BLHeli Motor Poles",
       "Range": {
         "high": "127",
@@ -60959,6 +60967,15 @@
       "Description": "XYZ position of the optical flow sensor focal point relative to the body frame origin (Z-axis)",
       "DisplayName": "Opflow Pos",
       "Units": "m"
+    },
+    "SIM_FLOW_QUAL": {
+      "Description": "Surface quality the simulated optical flow sensor reports, 0 to 255. Real sensors drop this over poor or unlit surfaces and when they cannot focus, so lowering it exercises code that keys on flow quality.",
+      "DisplayName": "Optical flow surface quality",
+      "Range": {
+        "high": "255",
+        "low": "0"
+      },
+      "User": "Advanced"
     },
     "SIM_FLOW_RATE": {
       "Description": "Opflow Data Rate",

@@ -686,7 +686,7 @@
         <field name="Units">deg</field>
         <field name="UnitText">degrees</field>
       </param>
-      <param humanName="Plane Follow Scripting Close Distance" name="FOLLP_DIST_CLOSE" documentation="When closer than this distance assume we track by heading">
+      <param humanName="Plane Follow Scripting Close Distance" name="FOLLP_DIST_CLOSE" documentation="When closer than this distance assume we track by heading. A target more than 4 times this distance away is steered at by position, ignoring its heading and roll">
         <field name="Range">0 100</field>
         <field name="Units">m</field>
         <field name="UnitText">meters</field>
@@ -731,7 +731,7 @@
         <field name="Range">0 1</field>
       </param>
       <param humanName="Plane Follow crosstrack PID controller D term" name="FOLLP_XT_D" documentation="D term for the crosstrack/heading PID controller">
-        <field name="Range">0 1</field>
+        <field name="Range">0 2</field>
       </param>
       <param humanName="Plane Follow crosstrack PID controller maximum correction" name="FOLLP_XT_MAX" documentation="maximum correction retured by the crosstrack/heading PID controller">
         <field name="Range">0 1</field>
@@ -747,6 +747,9 @@
         <field name="Range">0 0.2</field>
         <field name="Units">s</field>
         <field name="UnitText">seconds</field>
+      </param>
+      <param humanName="Plane Follow turn heading feed-forward" name="FOLLP_HDG_FF" documentation="scales how far ahead of the target's heading the commanded heading is placed while the target is banked. 1 is the heading error GUIDED_P needs to hold the target's bank, 0 disables">
+        <field name="Range">0 2</field>
       </param>
       <param humanName="Slung Payload enable" name="SLUP_ENABLE" documentation="Slung Payload enable" user="Standard">
         <values>
@@ -27949,7 +27952,7 @@
           <value code="5">Mavlink Serial Channel5</value>
         </values>
       </param>
-      <param humanName="BLHeli Motor Poles" name="SERVO_BLH_POLES" documentation="This allows calculation of true RPM from ESC's eRPM. The default is 14." user="Advanced">
+      <param humanName="BLHeli Motor Poles" name="SERVO_BLH_POLES" documentation="Generally the number of magnets (magnet poles) in your motor(s), not stator poles. This allows calculation of true RPM from ESC's eRPM. The default is 14." user="Advanced">
         <field name="Range">1 127</field>
         <field name="RebootRequired">True</field>
       </param>

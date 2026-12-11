@@ -3164,7 +3164,7 @@ FOLLP\_DIST\_CLOSE: Plane Follow Scripting Close Distance
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-When closer than this distance assume we track by heading
+When closer than this distance assume we track by heading\. A target more than 4 times this distance away is steered at by position\, ignoring its heading and roll
 
 
 +----------+--------+
@@ -3404,7 +3404,7 @@ D term for the crosstrack\/heading PID controller
 +--------+
 | Range  |
 +========+
-| 0 to 1 |
+| 0 to 2 |
 +--------+
 
 
@@ -3460,6 +3460,24 @@ refresh rate for Plane Follow updates
 +==========+=========+
 | 0 to 0.2 | seconds |
 +----------+---------+
+
+
+
+
+.. _FOLLP_HDG_FF:
+
+FOLLP\_HDG\_FF: Plane Follow turn heading feed\-forward
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+scales how far ahead of the target\'s heading the commanded heading is placed while the target is banked\. 1 is the heading error GUIDED\_P needs to hold the target\'s bank\, 0 disables
+
+
++--------+
+| Range  |
++========+
+| 0 to 2 |
++--------+
 
 
 
@@ -119059,7 +119077,7 @@ SERVO\_BLH\_POLES: BLHeli Motor Poles
 | *Note: This parameter is for advanced users*
 | *Note: Reboot required after change*
 
-This allows calculation of true RPM from ESC\'s eRPM\. The default is 14\.
+Generally the number of magnets \(magnet poles\) in your motor\(s\)\, not stator poles\. This allows calculation of true RPM from ESC\'s eRPM\. The default is 14\.
 
 
 +----------+
@@ -120042,6 +120060,25 @@ Constant offset added to the Y axis simulated optical flow rate\, for fault inje
 +====================+
 | radians per second |
 +--------------------+
+
+
+
+
+.. _SIM_FLOW_QUAL:
+
+SIM\_FLOW\_QUAL: Optical flow surface quality
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+| *Note: This parameter is for advanced users*
+
+Surface quality the simulated optical flow sensor reports\, 0 to 255\. Real sensors drop this over poor or unlit surfaces and when they cannot focus\, so lowering it exercises code that keys on flow quality\.
+
+
++----------+
+| Range    |
++==========+
+| 0 to 255 |
++----------+
 
 
 

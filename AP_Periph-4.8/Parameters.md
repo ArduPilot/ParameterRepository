@@ -1432,7 +1432,7 @@ If the target is greater than this many degrees left or right, assume it's turni
 
 ## FOLLP_DIST_CLOSE: Plane Follow Scripting Close Distance
 
-When closer than this distance assume we track by heading
+When closer than this distance assume we track by heading. A target more than 4 times this distance away is steered at by position, ignoring its heading and roll
 
 - Range: 0 100
 
@@ -1516,7 +1516,7 @@ I term for the crosstrack/heading PID controller
 
 D term for the crosstrack/heading PID controller
 
-- Range: 0 1
+- Range: 0 2
 
 ## FOLLP_XT_MAX: Plane Follow crosstrack PID controller maximum correction
 
@@ -1541,6 +1541,12 @@ refresh rate for Plane Follow updates
 - Range: 0 0.2
 
 - Units: s
+
+## FOLLP_HDG_FF: Plane Follow turn heading feed-forward
+
+scales how far ahead of the target's heading the commanded heading is placed while the target is banked. 1 is the heading error GUIDED_P needs to hold the target's bank, 0 disables
+
+- Range: 0 2
 
 ## SLUP_ENABLE: Slung Payload enable
 
@@ -32789,7 +32795,7 @@ This sets the mavlink channel to use for blheli pass-thru. The channel number is
 
 *Note: This parameter is for advanced users*
 
-This allows calculation of true RPM from ESC's eRPM. The default is 14.
+Generally the number of magnets (magnet poles) in your motor(s), not stator poles. This allows calculation of true RPM from ESC's eRPM. The default is 14.
 
 - Range: 1 127
 
@@ -40270,6 +40276,14 @@ Constant offset added to the X axis simulated optical flow rate, for fault injec
 Constant offset added to the Y axis simulated optical flow rate, for fault injection (false motion on one axis while stationary)
 
 - Units: rad/s
+
+## SIM_FLOW_QUAL: Optical flow surface quality
+
+*Note: This parameter is for advanced users*
+
+Surface quality the simulated optical flow sensor reports, 0 to 255. Real sensors drop this over poor or unlit surfaces and when they cannot focus, so lowering it exercises code that keys on flow quality.
+
+- Range: 0 255
 
 ## SIM_ADSB_COUNT: Number of ADSB aircrafts
 

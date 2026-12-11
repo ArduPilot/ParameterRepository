@@ -127990,7 +127990,7 @@ SERVO\_BLH\_POLES: BLHeli Motor Poles
 | *Note: This parameter is for advanced users*
 | *Note: Reboot required after change*
 
-This allows calculation of true RPM from ESC\'s eRPM\. The default is 14\.
+Generally the number of magnets \(magnet poles\) in your motor\(s\)\, not stator poles\. This allows calculation of true RPM from ESC\'s eRPM\. The default is 14\.
 
 
 +----------+
@@ -130927,6 +130927,25 @@ XYZ position of the optical flow sensor focal point relative to the body frame o
 +========+
 | meters |
 +--------+
+
+
+
+
+.. _SIM_FLOW_QUAL:
+
+SIM\_FLOW\_QUAL: Optical flow surface quality
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+| *Note: This parameter is for advanced users*
+
+Surface quality the simulated optical flow sensor reports\, 0 to 255\. Real sensors drop this over poor or unlit surfaces and when they cannot focus\, so lowering it exercises code that keys on flow quality\.
+
+
++----------+
+| Range    |
++==========+
+| 0 to 255 |
++----------+
 
 
 

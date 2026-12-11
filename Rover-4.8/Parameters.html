@@ -1533,7 +1533,7 @@ DO NOT EDIT
 
 <h2>Plane Follow Scripting Close Distance (FOLLP_DIST_CLOSE)</h2>
 
-<p>When closer than this distance assume we track by heading</p>
+<p>When closer than this distance assume we track by heading. A target more than 4 times this distance away is steered at by position, ignoring its heading and roll</p>
 <ul>
 <li>Range: 0 100</li>
 <li>Units: meters</li>
@@ -1641,7 +1641,7 @@ DO NOT EDIT
 
 <p>D term for the crosstrack/heading PID controller</p>
 <ul>
-<li>Range: 0 1</li>
+<li>Range: 0 2</li>
 </ul>
 
 
@@ -1669,6 +1669,14 @@ DO NOT EDIT
 <ul>
 <li>Range: 0 0.2</li>
 <li>Units: seconds</li>
+</ul>
+
+
+<h2>Plane Follow turn heading feed-forward (FOLLP_HDG_FF)</h2>
+
+<p>scales how far ahead of the target&#x27;s heading the commanded heading is placed while the target is banked. 1 is the heading error GUIDED_P needs to hold the target&#x27;s bank, 0 disables</p>
+<ul>
+<li>Range: 0 2</li>
 </ul>
 
 
@@ -56927,7 +56935,7 @@ DO NOT EDIT
 
 <h2>BLHeli Motor Poles (SERVO_BLH_POLES)</h2><em>Note: This parameter is for advanced users</em><br>
 
-<p>This allows calculation of true RPM from ESC&#x27;s eRPM. The default is 14.</p>
+<p>Generally the number of magnets (magnet poles) in your motor(s), not stator poles. This allows calculation of true RPM from ESC&#x27;s eRPM. The default is 14.</p>
 <ul>
 <li>Range: 1 127</li>
 <li>RebootRequired: True</li>
@@ -57223,6 +57231,14 @@ DO NOT EDIT
 <p>Constant offset added to the Y axis simulated optical flow rate, for fault injection (false motion on one axis while stationary)</p>
 <ul>
 <li>Units: radians per second</li>
+</ul>
+
+
+<h2>Optical flow surface quality (SIM_FLOW_QUAL)</h2><em>Note: This parameter is for advanced users</em><br>
+
+<p>Surface quality the simulated optical flow sensor reports, 0 to 255. Real sensors drop this over poor or unlit surfaces and when they cannot focus, so lowering it exercises code that keys on flow quality.</p>
+<ul>
+<li>Range: 0 255</li>
 </ul>
 
 
