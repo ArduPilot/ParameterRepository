@@ -65885,6 +65885,12 @@
       "RebootRequired": "True",
       "User": "Advanced"
     },
+    "TEMP10_DEV_ID": {
+      "Description": "Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID",
+      "DisplayName": "Temperature sensor ID",
+      "ReadOnly": "True",
+      "User": "Advanced"
+    },
     "TEMP10_MSG_ID": {
       "Description": "Sets the message device ID this backend listens for",
       "DisplayName": "Temperature sensor DroneCAN message ID",
@@ -66005,6 +66011,12 @@
         "low": "0"
       },
       "RebootRequired": "True",
+      "User": "Advanced"
+    },
+    "TEMP11_DEV_ID": {
+      "Description": "Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID",
+      "DisplayName": "Temperature sensor ID",
+      "ReadOnly": "True",
       "User": "Advanced"
     },
     "TEMP11_MSG_ID": {
@@ -66129,6 +66141,12 @@
       "RebootRequired": "True",
       "User": "Advanced"
     },
+    "TEMP12_DEV_ID": {
+      "Description": "Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID",
+      "DisplayName": "Temperature sensor ID",
+      "ReadOnly": "True",
+      "User": "Advanced"
+    },
     "TEMP12_MSG_ID": {
       "Description": "Sets the message device ID this backend listens for",
       "DisplayName": "Temperature sensor DroneCAN message ID",
@@ -66249,6 +66267,12 @@
         "low": "0"
       },
       "RebootRequired": "True",
+      "User": "Advanced"
+    },
+    "TEMP13_DEV_ID": {
+      "Description": "Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID",
+      "DisplayName": "Temperature sensor ID",
+      "ReadOnly": "True",
       "User": "Advanced"
     },
     "TEMP13_MSG_ID": {
@@ -66373,6 +66397,12 @@
       "RebootRequired": "True",
       "User": "Advanced"
     },
+    "TEMP14_DEV_ID": {
+      "Description": "Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID",
+      "DisplayName": "Temperature sensor ID",
+      "ReadOnly": "True",
+      "User": "Advanced"
+    },
     "TEMP14_MSG_ID": {
       "Description": "Sets the message device ID this backend listens for",
       "DisplayName": "Temperature sensor DroneCAN message ID",
@@ -66493,6 +66523,12 @@
         "low": "0"
       },
       "RebootRequired": "True",
+      "User": "Advanced"
+    },
+    "TEMP15_DEV_ID": {
+      "Description": "Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID",
+      "DisplayName": "Temperature sensor ID",
+      "ReadOnly": "True",
       "User": "Advanced"
     },
     "TEMP15_MSG_ID": {
@@ -66617,6 +66653,12 @@
       "RebootRequired": "True",
       "User": "Advanced"
     },
+    "TEMP1_DEV_ID": {
+      "Description": "Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID",
+      "DisplayName": "Temperature sensor ID",
+      "ReadOnly": "True",
+      "User": "Advanced"
+    },
     "TEMP1_MSG_ID": {
       "Description": "Sets the message device ID this backend listens for",
       "DisplayName": "Temperature sensor DroneCAN message ID",
@@ -66737,6 +66779,12 @@
         "low": "0"
       },
       "RebootRequired": "True",
+      "User": "Advanced"
+    },
+    "TEMP2_DEV_ID": {
+      "Description": "Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID",
+      "DisplayName": "Temperature sensor ID",
+      "ReadOnly": "True",
       "User": "Advanced"
     },
     "TEMP2_MSG_ID": {
@@ -66861,6 +66909,12 @@
       "RebootRequired": "True",
       "User": "Advanced"
     },
+    "TEMP3_DEV_ID": {
+      "Description": "Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID",
+      "DisplayName": "Temperature sensor ID",
+      "ReadOnly": "True",
+      "User": "Advanced"
+    },
     "TEMP3_MSG_ID": {
       "Description": "Sets the message device ID this backend listens for",
       "DisplayName": "Temperature sensor DroneCAN message ID",
@@ -66981,6 +67035,12 @@
         "low": "0"
       },
       "RebootRequired": "True",
+      "User": "Advanced"
+    },
+    "TEMP4_DEV_ID": {
+      "Description": "Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID",
+      "DisplayName": "Temperature sensor ID",
+      "ReadOnly": "True",
       "User": "Advanced"
     },
     "TEMP4_MSG_ID": {
@@ -67105,6 +67165,12 @@
       "RebootRequired": "True",
       "User": "Advanced"
     },
+    "TEMP5_DEV_ID": {
+      "Description": "Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID",
+      "DisplayName": "Temperature sensor ID",
+      "ReadOnly": "True",
+      "User": "Advanced"
+    },
     "TEMP5_MSG_ID": {
       "Description": "Sets the message device ID this backend listens for",
       "DisplayName": "Temperature sensor DroneCAN message ID",
@@ -67225,6 +67291,12 @@
         "low": "0"
       },
       "RebootRequired": "True",
+      "User": "Advanced"
+    },
+    "TEMP6_DEV_ID": {
+      "Description": "Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID",
+      "DisplayName": "Temperature sensor ID",
+      "ReadOnly": "True",
       "User": "Advanced"
     },
     "TEMP6_MSG_ID": {
@@ -67349,6 +67421,12 @@
       "RebootRequired": "True",
       "User": "Advanced"
     },
+    "TEMP7_DEV_ID": {
+      "Description": "Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID",
+      "DisplayName": "Temperature sensor ID",
+      "ReadOnly": "True",
+      "User": "Advanced"
+    },
     "TEMP7_MSG_ID": {
       "Description": "Sets the message device ID this backend listens for",
       "DisplayName": "Temperature sensor DroneCAN message ID",
@@ -67471,6 +67549,12 @@
       "RebootRequired": "True",
       "User": "Advanced"
     },
+    "TEMP8_DEV_ID": {
+      "Description": "Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID",
+      "DisplayName": "Temperature sensor ID",
+      "ReadOnly": "True",
+      "User": "Advanced"
+    },
     "TEMP8_MSG_ID": {
       "Description": "Sets the message device ID this backend listens for",
       "DisplayName": "Temperature sensor DroneCAN message ID",
@@ -67591,6 +67675,12 @@
         "low": "0"
       },
       "RebootRequired": "True",
+      "User": "Advanced"
+    },
+    "TEMP9_DEV_ID": {
+      "Description": "Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID",
+      "DisplayName": "Temperature sensor ID",
+      "ReadOnly": "True",
       "User": "Advanced"
     },
     "TEMP9_MSG_ID": {

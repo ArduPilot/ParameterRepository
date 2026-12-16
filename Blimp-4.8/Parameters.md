@@ -32949,6 +32949,14 @@ Sensor Source is used to designate which device's temperature report will be rep
 
 Sensor Source Identification is used to replace a specific instance of a system component's temperature report with the temp sensor's. Examples: TEMP_SRC = 1 (ESC), TEMP_SRC_ID = 1 will set the temp of ESC1. TEMP_SRC = 3 (BatteryIndex),TEMP_SRC_ID = 2 will set the temp of BATT2. TEMP_SRC = 4 (BatteryId/SerialNum),TEMP_SRC_ID=42 will set the temp of all batteries that have param BATTn_SERIAL = 42.
 
+## TEMP1_DEV_ID: Temperature sensor ID
+
+*Note: This parameter is for advanced users*
+
+Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID
+
+- ReadOnly: True
+
 ## TEMP1_PIN: Temperature sensor analog voltage sensing pin
 
 Sets the analog input pin that should be used for temprature monitoring. Values for some autopilots are given as examples. Search wiki for "Analog pins".
@@ -33065,6 +33073,14 @@ Sensor Source is used to designate which device's temperature report will be rep
 ## TEMP2_SRC_ID: Sensor Source Identification
 
 Sensor Source Identification is used to replace a specific instance of a system component's temperature report with the temp sensor's. Examples: TEMP_SRC = 1 (ESC), TEMP_SRC_ID = 1 will set the temp of ESC1. TEMP_SRC = 3 (BatteryIndex),TEMP_SRC_ID = 2 will set the temp of BATT2. TEMP_SRC = 4 (BatteryId/SerialNum),TEMP_SRC_ID=42 will set the temp of all batteries that have param BATTn_SERIAL = 42.
+
+## TEMP2_DEV_ID: Temperature sensor ID
+
+*Note: This parameter is for advanced users*
+
+Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID
+
+- ReadOnly: True
 
 ## TEMP2_PIN: Temperature sensor analog voltage sensing pin
 
@@ -33183,6 +33199,14 @@ Sensor Source is used to designate which device's temperature report will be rep
 
 Sensor Source Identification is used to replace a specific instance of a system component's temperature report with the temp sensor's. Examples: TEMP_SRC = 1 (ESC), TEMP_SRC_ID = 1 will set the temp of ESC1. TEMP_SRC = 3 (BatteryIndex),TEMP_SRC_ID = 2 will set the temp of BATT2. TEMP_SRC = 4 (BatteryId/SerialNum),TEMP_SRC_ID=42 will set the temp of all batteries that have param BATTn_SERIAL = 42.
 
+## TEMP3_DEV_ID: Temperature sensor ID
+
+*Note: This parameter is for advanced users*
+
+Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID
+
+- ReadOnly: True
+
 ## TEMP3_PIN: Temperature sensor analog voltage sensing pin
 
 Sets the analog input pin that should be used for temprature monitoring. Values for some autopilots are given as examples. Search wiki for "Analog pins".
@@ -33299,6 +33323,14 @@ Sensor Source is used to designate which device's temperature report will be rep
 ## TEMP4_SRC_ID: Sensor Source Identification
 
 Sensor Source Identification is used to replace a specific instance of a system component's temperature report with the temp sensor's. Examples: TEMP_SRC = 1 (ESC), TEMP_SRC_ID = 1 will set the temp of ESC1. TEMP_SRC = 3 (BatteryIndex),TEMP_SRC_ID = 2 will set the temp of BATT2. TEMP_SRC = 4 (BatteryId/SerialNum),TEMP_SRC_ID=42 will set the temp of all batteries that have param BATTn_SERIAL = 42.
+
+## TEMP4_DEV_ID: Temperature sensor ID
+
+*Note: This parameter is for advanced users*
+
+Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID
+
+- ReadOnly: True
 
 ## TEMP4_PIN: Temperature sensor analog voltage sensing pin
 
@@ -33417,6 +33449,14 @@ Sensor Source is used to designate which device's temperature report will be rep
 
 Sensor Source Identification is used to replace a specific instance of a system component's temperature report with the temp sensor's. Examples: TEMP_SRC = 1 (ESC), TEMP_SRC_ID = 1 will set the temp of ESC1. TEMP_SRC = 3 (BatteryIndex),TEMP_SRC_ID = 2 will set the temp of BATT2. TEMP_SRC = 4 (BatteryId/SerialNum),TEMP_SRC_ID=42 will set the temp of all batteries that have param BATTn_SERIAL = 42.
 
+## TEMP5_DEV_ID: Temperature sensor ID
+
+*Note: This parameter is for advanced users*
+
+Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID
+
+- ReadOnly: True
+
 ## TEMP5_PIN: Temperature sensor analog voltage sensing pin
 
 Sets the analog input pin that should be used for temprature monitoring. Values for some autopilots are given as examples. Search wiki for "Analog pins".
@@ -33533,6 +33573,14 @@ Sensor Source is used to designate which device's temperature report will be rep
 ## TEMP6_SRC_ID: Sensor Source Identification
 
 Sensor Source Identification is used to replace a specific instance of a system component's temperature report with the temp sensor's. Examples: TEMP_SRC = 1 (ESC), TEMP_SRC_ID = 1 will set the temp of ESC1. TEMP_SRC = 3 (BatteryIndex),TEMP_SRC_ID = 2 will set the temp of BATT2. TEMP_SRC = 4 (BatteryId/SerialNum),TEMP_SRC_ID=42 will set the temp of all batteries that have param BATTn_SERIAL = 42.
+
+## TEMP6_DEV_ID: Temperature sensor ID
+
+*Note: This parameter is for advanced users*
+
+Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID
+
+- ReadOnly: True
 
 ## TEMP6_PIN: Temperature sensor analog voltage sensing pin
 
@@ -33651,6 +33699,14 @@ Sensor Source is used to designate which device's temperature report will be rep
 
 Sensor Source Identification is used to replace a specific instance of a system component's temperature report with the temp sensor's. Examples: TEMP_SRC = 1 (ESC), TEMP_SRC_ID = 1 will set the temp of ESC1. TEMP_SRC = 3 (BatteryIndex),TEMP_SRC_ID = 2 will set the temp of BATT2. TEMP_SRC = 4 (BatteryId/SerialNum),TEMP_SRC_ID=42 will set the temp of all batteries that have param BATTn_SERIAL = 42.
 
+## TEMP7_DEV_ID: Temperature sensor ID
+
+*Note: This parameter is for advanced users*
+
+Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID
+
+- ReadOnly: True
+
 ## TEMP7_PIN: Temperature sensor analog voltage sensing pin
 
 Sets the analog input pin that should be used for temprature monitoring. Values for some autopilots are given as examples. Search wiki for "Analog pins".
@@ -33767,6 +33823,14 @@ Sensor Source is used to designate which device's temperature report will be rep
 ## TEMP8_SRC_ID: Sensor Source Identification
 
 Sensor Source Identification is used to replace a specific instance of a system component's temperature report with the temp sensor's. Examples: TEMP_SRC = 1 (ESC), TEMP_SRC_ID = 1 will set the temp of ESC1. TEMP_SRC = 3 (BatteryIndex),TEMP_SRC_ID = 2 will set the temp of BATT2. TEMP_SRC = 4 (BatteryId/SerialNum),TEMP_SRC_ID=42 will set the temp of all batteries that have param BATTn_SERIAL = 42.
+
+## TEMP8_DEV_ID: Temperature sensor ID
+
+*Note: This parameter is for advanced users*
+
+Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID
+
+- ReadOnly: True
 
 ## TEMP8_PIN: Temperature sensor analog voltage sensing pin
 
@@ -33885,6 +33949,14 @@ Sensor Source is used to designate which device's temperature report will be rep
 
 Sensor Source Identification is used to replace a specific instance of a system component's temperature report with the temp sensor's. Examples: TEMP_SRC = 1 (ESC), TEMP_SRC_ID = 1 will set the temp of ESC1. TEMP_SRC = 3 (BatteryIndex),TEMP_SRC_ID = 2 will set the temp of BATT2. TEMP_SRC = 4 (BatteryId/SerialNum),TEMP_SRC_ID=42 will set the temp of all batteries that have param BATTn_SERIAL = 42.
 
+## TEMP9_DEV_ID: Temperature sensor ID
+
+*Note: This parameter is for advanced users*
+
+Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID
+
+- ReadOnly: True
+
 ## TEMP9_PIN: Temperature sensor analog voltage sensing pin
 
 Sets the analog input pin that should be used for temprature monitoring. Values for some autopilots are given as examples. Search wiki for "Analog pins".
@@ -34001,6 +34073,14 @@ Sensor Source is used to designate which device's temperature report will be rep
 ## TEMP10_SRC_ID: Sensor Source Identification
 
 Sensor Source Identification is used to replace a specific instance of a system component's temperature report with the temp sensor's. Examples: TEMP_SRC = 1 (ESC), TEMP_SRC_ID = 1 will set the temp of ESC1. TEMP_SRC = 3 (BatteryIndex),TEMP_SRC_ID = 2 will set the temp of BATT2. TEMP_SRC = 4 (BatteryId/SerialNum),TEMP_SRC_ID=42 will set the temp of all batteries that have param BATTn_SERIAL = 42.
+
+## TEMP10_DEV_ID: Temperature sensor ID
+
+*Note: This parameter is for advanced users*
+
+Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID
+
+- ReadOnly: True
 
 ## TEMP10_PIN: Temperature sensor analog voltage sensing pin
 
@@ -34119,6 +34199,14 @@ Sensor Source is used to designate which device's temperature report will be rep
 
 Sensor Source Identification is used to replace a specific instance of a system component's temperature report with the temp sensor's. Examples: TEMP_SRC = 1 (ESC), TEMP_SRC_ID = 1 will set the temp of ESC1. TEMP_SRC = 3 (BatteryIndex),TEMP_SRC_ID = 2 will set the temp of BATT2. TEMP_SRC = 4 (BatteryId/SerialNum),TEMP_SRC_ID=42 will set the temp of all batteries that have param BATTn_SERIAL = 42.
 
+## TEMP11_DEV_ID: Temperature sensor ID
+
+*Note: This parameter is for advanced users*
+
+Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID
+
+- ReadOnly: True
+
 ## TEMP11_PIN: Temperature sensor analog voltage sensing pin
 
 Sets the analog input pin that should be used for temprature monitoring. Values for some autopilots are given as examples. Search wiki for "Analog pins".
@@ -34235,6 +34323,14 @@ Sensor Source is used to designate which device's temperature report will be rep
 ## TEMP12_SRC_ID: Sensor Source Identification
 
 Sensor Source Identification is used to replace a specific instance of a system component's temperature report with the temp sensor's. Examples: TEMP_SRC = 1 (ESC), TEMP_SRC_ID = 1 will set the temp of ESC1. TEMP_SRC = 3 (BatteryIndex),TEMP_SRC_ID = 2 will set the temp of BATT2. TEMP_SRC = 4 (BatteryId/SerialNum),TEMP_SRC_ID=42 will set the temp of all batteries that have param BATTn_SERIAL = 42.
+
+## TEMP12_DEV_ID: Temperature sensor ID
+
+*Note: This parameter is for advanced users*
+
+Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID
+
+- ReadOnly: True
 
 ## TEMP12_PIN: Temperature sensor analog voltage sensing pin
 
@@ -34353,6 +34449,14 @@ Sensor Source is used to designate which device's temperature report will be rep
 
 Sensor Source Identification is used to replace a specific instance of a system component's temperature report with the temp sensor's. Examples: TEMP_SRC = 1 (ESC), TEMP_SRC_ID = 1 will set the temp of ESC1. TEMP_SRC = 3 (BatteryIndex),TEMP_SRC_ID = 2 will set the temp of BATT2. TEMP_SRC = 4 (BatteryId/SerialNum),TEMP_SRC_ID=42 will set the temp of all batteries that have param BATTn_SERIAL = 42.
 
+## TEMP13_DEV_ID: Temperature sensor ID
+
+*Note: This parameter is for advanced users*
+
+Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID
+
+- ReadOnly: True
+
 ## TEMP13_PIN: Temperature sensor analog voltage sensing pin
 
 Sets the analog input pin that should be used for temprature monitoring. Values for some autopilots are given as examples. Search wiki for "Analog pins".
@@ -34470,6 +34574,14 @@ Sensor Source is used to designate which device's temperature report will be rep
 
 Sensor Source Identification is used to replace a specific instance of a system component's temperature report with the temp sensor's. Examples: TEMP_SRC = 1 (ESC), TEMP_SRC_ID = 1 will set the temp of ESC1. TEMP_SRC = 3 (BatteryIndex),TEMP_SRC_ID = 2 will set the temp of BATT2. TEMP_SRC = 4 (BatteryId/SerialNum),TEMP_SRC_ID=42 will set the temp of all batteries that have param BATTn_SERIAL = 42.
 
+## TEMP14_DEV_ID: Temperature sensor ID
+
+*Note: This parameter is for advanced users*
+
+Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID
+
+- ReadOnly: True
+
 ## TEMP14_PIN: Temperature sensor analog voltage sensing pin
 
 Sets the analog input pin that should be used for temprature monitoring. Values for some autopilots are given as examples. Search wiki for "Analog pins".
@@ -34586,6 +34698,14 @@ Sensor Source is used to designate which device's temperature report will be rep
 ## TEMP15_SRC_ID: Sensor Source Identification
 
 Sensor Source Identification is used to replace a specific instance of a system component's temperature report with the temp sensor's. Examples: TEMP_SRC = 1 (ESC), TEMP_SRC_ID = 1 will set the temp of ESC1. TEMP_SRC = 3 (BatteryIndex),TEMP_SRC_ID = 2 will set the temp of BATT2. TEMP_SRC = 4 (BatteryId/SerialNum),TEMP_SRC_ID=42 will set the temp of all batteries that have param BATTn_SERIAL = 42.
+
+## TEMP15_DEV_ID: Temperature sensor ID
+
+*Note: This parameter is for advanced users*
+
+Temperature sensor ID, taking into account its bus type, bus, address and sensor type. Zero if the sensor has not been detected. For DroneCAN the address is the node ID of the first node heard sending the configured message ID since boot, so sensors sharing a node share an ID
+
+- ReadOnly: True
 
 ## TEMP15_PIN: Temperature sensor analog voltage sensing pin
 
