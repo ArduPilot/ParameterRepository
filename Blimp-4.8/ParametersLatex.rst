@@ -8566,29 +8566,6 @@ Enable airspeed sensor support
 
 
 
-.. _ARSPD_TUBE_ORDER:
-
-ARSPD\_TUBE\_ORDER: Control pitot tube order
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-| *Note: This parameter is for advanced users*
-
-This parameter allows you to control whether the order in which the tubes are attached to your pitot tube matters\. If you set this to 0 then the first \(often the top\) connector on the sensor needs to be the stagnation pressure \(the pressure at the tip of the pitot tube\)\. If set to 1 then the second \(often the bottom\) connector needs to be the stagnation pressure\. If set to 2 \(the default\) then the airspeed driver will accept either order\. The reason you may wish to specify the order is it will allow your airspeed sensor to detect if the aircraft is receiving excessive pressure on the static port compared to the stagnation port such as during a stall\, which would otherwise be seen as a positive airspeed\.
-
-
-+-------+-------------+
-| Value | Meaning     |
-+=======+=============+
-| 0     | Normal      |
-+-------+-------------+
-| 1     | Swapped     |
-+-------+-------------+
-| 2     | Auto Detect |
-+-------+-------------+
-
-
-
-
 .. _ARSPD_PRIMARY:
 
 ARSPD\_PRIMARY: Primary airspeed sensor
@@ -89916,8 +89893,9 @@ VTX\_TYPES: Allowed VTX control transports
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 | *Note: This parameter is for advanced users*
+| *Note: Reboot required after change*
 
-Bitmask of the control transports permitted to manage the VTX\. AP\_VideoTX represents a single VTX\, so when more than one transport is present \(for example a CRSF VTX on the receiver and an MSP VTX on the goggles\) this selects which one owns it\. Clear a transport\'s bit to stop it taking control of the VTX\.
+Bitmask of the control transports permitted to manage the VTX\. AP\_VideoTX represents a single VTX\, so when more than one transport is present \(for example a CRSF VTX on the receiver and an MSP VTX on the goggles\) this selects which one owns it\. Clear a transport\'s bit to stop it taking control of the VTX\. CRSF is not used once a VTX has answered on a SmartAudio or Tramp port\.
 
 
 +-----+------------+

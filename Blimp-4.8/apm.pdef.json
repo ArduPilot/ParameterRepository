@@ -376,16 +376,6 @@
         "5": "6th Sensor"
       }
     },
-    "ARSPD_TUBE_ORDER": {
-      "Description": "This parameter allows you to control whether the order in which the tubes are attached to your pitot tube matters. If you set this to 0 then the first (often the top) connector on the sensor needs to be the stagnation pressure (the pressure at the tip of the pitot tube). If set to 1 then the second (often the bottom) connector needs to be the stagnation pressure. If set to 2 (the default) then the airspeed driver will accept either order. The reason you may wish to specify the order is it will allow your airspeed sensor to detect if the aircraft is receiving excessive pressure on the static port compared to the stagnation port such as during a stall, which would otherwise be seen as a positive airspeed.",
-      "DisplayName": "Control pitot tube order",
-      "User": "Advanced",
-      "Values": {
-        "0": "Normal",
-        "1": "Swapped",
-        "2": "Auto Detect"
-      }
-    },
     "ARSPD_WIND_GATE": {
       "Description": "This parameter and function is not used by this vehicle.",
       "DisplayName": "Re-enable Consistency Check Gate Size",
@@ -41555,8 +41545,9 @@
         "2": "Tramp",
         "3": "MSP"
       },
-      "Description": "Bitmask of the control transports permitted to manage the VTX. AP_VideoTX represents a single VTX, so when more than one transport is present (for example a CRSF VTX on the receiver and an MSP VTX on the goggles) this selects which one owns it. Clear a transport's bit to stop it taking control of the VTX.",
+      "Description": "Bitmask of the control transports permitted to manage the VTX. AP_VideoTX represents a single VTX, so when more than one transport is present (for example a CRSF VTX on the receiver and an MSP VTX on the goggles) this selects which one owns it. Clear a transport's bit to stop it taking control of the VTX. CRSF is not used once a VTX has answered on a SmartAudio or Tramp port.",
       "DisplayName": "Allowed VTX control transports",
+      "RebootRequired": "True",
       "User": "Advanced"
     }
   },

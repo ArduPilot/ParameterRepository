@@ -2445,13 +2445,6 @@
           <value code="1">Enable</value>
         </values>
       </param>
-      <param humanName="Control pitot tube order" name="ARSPD_TUBE_ORDER" documentation="This parameter allows you to control whether the order in which the tubes are attached to your pitot tube matters. If you set this to 0 then the first (often the top) connector on the sensor needs to be the stagnation pressure (the pressure at the tip of the pitot tube). If set to 1 then the second (often the bottom) connector needs to be the stagnation pressure. If set to 2 (the default) then the airspeed driver will accept either order. The reason you may wish to specify the order is it will allow your airspeed sensor to detect if the aircraft is receiving excessive pressure on the static port compared to the stagnation port such as during a stall, which would otherwise be seen as a positive airspeed." user="Advanced">
-        <values>
-          <value code="0">Normal</value>
-          <value code="1">Swapped</value>
-          <value code="2">Auto Detect</value>
-        </values>
-      </param>
       <param humanName="Primary airspeed sensor" name="ARSPD_PRIMARY" documentation="This selects which airspeed sensor will be the primary if multiple sensors are found" user="Advanced">
         <values>
           <value code="0">FirstSensor</value>
@@ -46873,7 +46866,7 @@
       <param humanName="Video Transmitter Max Power Level" name="VTX_MAX_POWER" documentation="Video Transmitter Maximum Power Level. Different VTXs support different power levels, this prevents the power aux switch from requesting too high a power level. The switch supports 6 power levels and the selected power will be a subdivision between 0 and this setting.">
         <field name="Range">25 1000</field>
       </param>
-      <param humanName="Allowed VTX control transports" name="VTX_TYPES" documentation="Bitmask of the control transports permitted to manage the VTX. AP_VideoTX represents a single VTX, so when more than one transport is present (for example a CRSF VTX on the receiver and an MSP VTX on the goggles) this selects which one owns it. Clear a transport's bit to stop it taking control of the VTX." user="Advanced">
+      <param humanName="Allowed VTX control transports" name="VTX_TYPES" documentation="Bitmask of the control transports permitted to manage the VTX. AP_VideoTX represents a single VTX, so when more than one transport is present (for example a CRSF VTX on the receiver and an MSP VTX on the goggles) this selects which one owns it. Clear a transport's bit to stop it taking control of the VTX. CRSF is not used once a VTX has answered on a SmartAudio or Tramp port." user="Advanced">
         <bitmask>
           <bit code="0">CRSF</bit>
           <bit code="1">SmartAudio</bit>
@@ -46881,6 +46874,7 @@
           <bit code="3">MSP</bit>
         </bitmask>
         <field name="Bitmask">0:CRSF,1:SmartAudio,2:Tramp,3:MSP</field>
+        <field name="RebootRequired">True</field>
       </param>
     </parameters>
     <parameters name="WP_">
