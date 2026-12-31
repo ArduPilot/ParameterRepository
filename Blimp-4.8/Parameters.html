@@ -775,8 +775,34 @@ DO NOT EDIT
 
 <h2>Plane Follow lost target mode (FOLLP_FAIL_MODE)</h2>
 
-<p>Mode to switch to if the target is lost (no signal or &gt; FOLL_DIST_MAX).</p>
+<p>Mode to switch to if the target is lost (no signal or &gt; FOLL_DIST_MAX). If the vehicle refuses this mode, RTL is used</p>
 <ul>
+<table><th>Value</th><th>Meaning</th>
+<tr><td>0</td><td>Manual</td></tr>
+<tr><td>1</td><td>CIRCLE</td></tr>
+<tr><td>2</td><td>STABILIZE</td></tr>
+<tr><td>3</td><td>TRAINING</td></tr>
+<tr><td>4</td><td>ACRO</td></tr>
+<tr><td>5</td><td>FBWA</td></tr>
+<tr><td>6</td><td>FBWB</td></tr>
+<tr><td>7</td><td>CRUISE</td></tr>
+<tr><td>8</td><td>AUTOTUNE</td></tr>
+<tr><td>10</td><td>Auto</td></tr>
+<tr><td>11</td><td>RTL</td></tr>
+<tr><td>12</td><td>Loiter</td></tr>
+<tr><td>13</td><td>TAKEOFF</td></tr>
+<tr><td>17</td><td>QSTABILIZE</td></tr>
+<tr><td>18</td><td>QHOVER</td></tr>
+<tr><td>19</td><td>QLOITER</td></tr>
+<tr><td>20</td><td>QLAND</td></tr>
+<tr><td>21</td><td>QRTL</td></tr>
+<tr><td>22</td><td>QAUTOTUNE</td></tr>
+<tr><td>23</td><td>QACRO</td></tr>
+<tr><td>24</td><td>THERMAL</td></tr>
+<tr><td>25</td><td>Loiter to QLand</td></tr>
+<tr><td>26</td><td>AUTOLAND</td></tr>
+<tr><td>27</td><td>Glide</td></tr>
+</table>
 </ul>
 
 
@@ -784,6 +810,32 @@ DO NOT EDIT
 
 <p>Mode to switch to when follow mode is exited normally</p>
 <ul>
+<table><th>Value</th><th>Meaning</th>
+<tr><td>0</td><td>Manual</td></tr>
+<tr><td>1</td><td>CIRCLE</td></tr>
+<tr><td>2</td><td>STABILIZE</td></tr>
+<tr><td>3</td><td>TRAINING</td></tr>
+<tr><td>4</td><td>ACRO</td></tr>
+<tr><td>5</td><td>FBWA</td></tr>
+<tr><td>6</td><td>FBWB</td></tr>
+<tr><td>7</td><td>CRUISE</td></tr>
+<tr><td>8</td><td>AUTOTUNE</td></tr>
+<tr><td>10</td><td>Auto</td></tr>
+<tr><td>11</td><td>RTL</td></tr>
+<tr><td>12</td><td>Loiter</td></tr>
+<tr><td>13</td><td>TAKEOFF</td></tr>
+<tr><td>17</td><td>QSTABILIZE</td></tr>
+<tr><td>18</td><td>QHOVER</td></tr>
+<tr><td>19</td><td>QLOITER</td></tr>
+<tr><td>20</td><td>QLAND</td></tr>
+<tr><td>21</td><td>QRTL</td></tr>
+<tr><td>22</td><td>QAUTOTUNE</td></tr>
+<tr><td>23</td><td>QACRO</td></tr>
+<tr><td>24</td><td>THERMAL</td></tr>
+<tr><td>25</td><td>Loiter to QLand</td></tr>
+<tr><td>26</td><td>AUTOLAND</td></tr>
+<tr><td>27</td><td>Glide</td></tr>
+</table>
 </ul>
 
 

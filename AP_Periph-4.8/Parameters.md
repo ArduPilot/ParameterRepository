@@ -1020,11 +1020,65 @@ AHRS/EKF origin will be set to this altitude (in meters above sea level) if not 
 
 ## FOLLP_FAIL_MODE: Plane Follow lost target mode
 
-Mode to switch to if the target is lost (no signal or > FOLL_DIST_MAX).
+Mode to switch to if the target is lost (no signal or > FOLL_DIST_MAX). If the vehicle refuses this mode, RTL is used
+
+|Value|Meaning|
+|:---:|:---:|
+|0|Manual|
+|1|CIRCLE|
+|2|STABILIZE|
+|3|TRAINING|
+|4|ACRO|
+|5|FBWA|
+|6|FBWB|
+|7|CRUISE|
+|8|AUTOTUNE|
+|10|Auto|
+|11|RTL|
+|12|Loiter|
+|13|TAKEOFF|
+|17|QSTABILIZE|
+|18|QHOVER|
+|19|QLOITER|
+|20|QLAND|
+|21|QRTL|
+|22|QAUTOTUNE|
+|23|QACRO|
+|24|THERMAL|
+|25|Loiter to QLand|
+|26|AUTOLAND|
+|27|Glide|
 
 ## FOLLP_EXIT_MODE: Plane Follow exit mode
 
 Mode to switch to when follow mode is exited normally
+
+|Value|Meaning|
+|:---:|:---:|
+|0|Manual|
+|1|CIRCLE|
+|2|STABILIZE|
+|3|TRAINING|
+|4|ACRO|
+|5|FBWA|
+|6|FBWB|
+|7|CRUISE|
+|8|AUTOTUNE|
+|10|Auto|
+|11|RTL|
+|12|Loiter|
+|13|TAKEOFF|
+|17|QSTABILIZE|
+|18|QHOVER|
+|19|QLOITER|
+|20|QLAND|
+|21|QRTL|
+|22|QAUTOTUNE|
+|23|QACRO|
+|24|THERMAL|
+|25|Loiter to QLand|
+|26|AUTOLAND|
+|27|Glide|
 
 ## FOLLP_ACT_FN: Plane Follow Scripting ActivationFunction
 

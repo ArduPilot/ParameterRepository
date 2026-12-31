@@ -1115,10 +1115,62 @@
       <param humanName="AHRS/EKF Origin Altitude" name="AHRS_ORIG_ALT" documentation="AHRS/EKF origin will be set to this altitude (in meters above sea level) if not already set" user="Standard">
         <field name="Range">0 10000</field>
       </param>
-      <param humanName="Plane Follow lost target mode" name="FOLLP_FAIL_MODE" documentation="Mode to switch to if the target is lost (no signal or &gt; FOLL_DIST_MAX)." user="Standard">
-</param>
+      <param humanName="Plane Follow lost target mode" name="FOLLP_FAIL_MODE" documentation="Mode to switch to if the target is lost (no signal or &gt; FOLL_DIST_MAX). If the vehicle refuses this mode, RTL is used" user="Standard">
+        <values>
+          <value code="0">Manual</value>
+          <value code="1">CIRCLE</value>
+          <value code="2">STABILIZE</value>
+          <value code="3">TRAINING</value>
+          <value code="4">ACRO</value>
+          <value code="5">FBWA</value>
+          <value code="6">FBWB</value>
+          <value code="7">CRUISE</value>
+          <value code="8">AUTOTUNE</value>
+          <value code="10">Auto</value>
+          <value code="11">RTL</value>
+          <value code="12">Loiter</value>
+          <value code="13">TAKEOFF</value>
+          <value code="17">QSTABILIZE</value>
+          <value code="18">QHOVER</value>
+          <value code="19">QLOITER</value>
+          <value code="20">QLAND</value>
+          <value code="21">QRTL</value>
+          <value code="22">QAUTOTUNE</value>
+          <value code="23">QACRO</value>
+          <value code="24">THERMAL</value>
+          <value code="25">Loiter to QLand</value>
+          <value code="26">AUTOLAND</value>
+          <value code="27">Glide</value>
+        </values>
+      </param>
       <param humanName="Plane Follow exit mode" name="FOLLP_EXIT_MODE" documentation="Mode to switch to when follow mode is exited normally" user="Standard">
-</param>
+        <values>
+          <value code="0">Manual</value>
+          <value code="1">CIRCLE</value>
+          <value code="2">STABILIZE</value>
+          <value code="3">TRAINING</value>
+          <value code="4">ACRO</value>
+          <value code="5">FBWA</value>
+          <value code="6">FBWB</value>
+          <value code="7">CRUISE</value>
+          <value code="8">AUTOTUNE</value>
+          <value code="10">Auto</value>
+          <value code="11">RTL</value>
+          <value code="12">Loiter</value>
+          <value code="13">TAKEOFF</value>
+          <value code="17">QSTABILIZE</value>
+          <value code="18">QHOVER</value>
+          <value code="19">QLOITER</value>
+          <value code="20">QLAND</value>
+          <value code="21">QRTL</value>
+          <value code="22">QAUTOTUNE</value>
+          <value code="23">QACRO</value>
+          <value code="24">THERMAL</value>
+          <value code="25">Loiter to QLand</value>
+          <value code="26">AUTOLAND</value>
+          <value code="27">Glide</value>
+        </values>
+      </param>
       <param humanName="Plane Follow Scripting ActivationFunction" name="FOLLP_ACT_FN" documentation="Setting an RC channel's _OPTION to this value will use it for Plane Follow enable/disable">
         <field name="Range">300 307</field>
       </param>
